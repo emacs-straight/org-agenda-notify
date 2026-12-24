@@ -1,0 +1,2 @@
+;; Generated package description from org-agenda-notify.el  -*- no-byte-compile: t; lexical-binding:t -*-
+(define-package "org-agenda-notify" "1.1.3.0.20261223.2" "Get desktop notifications for Org agenda events" '((emacs "27.1")) :commit "2761a9fcd792790c3a84a9d60f32b337377d0e3b" :authors '(("Amy Pillow" . "amypillow@lavaceh.com") ("Stanislav Ochotnický" . "sochotnicky@gmail.com")) :maintainer '("Amy Pillow" . "amypillow@lavache.com") :keywords '("tools") :url "https://codeberg.org/strawburster/org-agenda-notify")

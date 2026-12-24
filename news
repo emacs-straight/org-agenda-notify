@@ -1,0 +1,126 @@
+# -*- mode: org -*-
+
+* 1.1.3
+
+- Renamed project from org-yaap to org-agenda-notify
+- Changed one-line description:
+
+  Get desktop notifications for Org agenda events.
+
+* 1.1.1
+
+- Add better documentation for urgency keyword
+- Updated maintainer information and location of releases
+- Add suggested changes from Philip Kaludercic <philipk@posteo.net>
+
+* 1.1.0
+
+So I guess I already released version 1.0.0 but it somehow slipped my
+mind entirely, so I am going to make another release that supersedes
+both of the last two releases, and also document the release notes
+from version 1.0.0 here:
+
+- Added new option `org-yaap-todo-keywords-only`.
+
+  If non-nil, alerts will only be sent for headings with an todo
+  keyword in this list.
+
+That's it? OK.
+
+* 0.3.0
+
+Change the todo keyword by clicking on a notification action.
+
+In addition, I added a recommendation to =org-yaap-script= to use
+=global-auto-revert-mode= to keep buffers in sync with the files if
+they change on disk, for using org-yaap asynchronously.
+
+New options:
+
+** =org-yaap-max-actions= (default 3)
+
+Set this to 0 to restore old behavior. This is the number of actions
+to show for each possible Org keyword a headline can be in.
+
+** =org-yaap-save-buffer= (default t)
+
+If non-nil, save the buffer after any changes are made via clicking on
+an action.
+
+* 0.2.1
+
+Updated authors, README.org
+
+
+* 0.2.0
+
+- Updated README
+
+Made more explicit instructions about date and time specification.
+
+- Plain time specification within headings is allowed
+
+Plain times can be useful for diary-style entries. For example:
+
+** Dentist 8:20am
+SCHEDULED: <%%(diary-cyclic 7 10 20 2022)>
+
+This will be alerted every Thursday at 8:20am.
+
+
+* 0.1.2
+
+See issue #3
+
+The problem: org-yaap-todo-only required org-yaap-include-tags to
+match in order to alert for any heading, even if it was in a TODO
+state.
+
+The solution: when todo only is in effect, all TODO headings will be
+alerted regardless of org-yaap-include-tags.
+
+
+* 0.1.1
+
+- Handling diary sexp time entries
+- Strip links from heading title before alerting
+
+
+* 0.1.0
+
+- Added ALERT_TIMEOUT option to customize the time before an alert is
+  dismissed
+
+- More documentation
+
+
+* 0.0.6
+
+Removed Emacs 29 emacsclient option '--reuse-frame'
+
+
+* 0.0.5
+
+- If an Emacs frame exists, reuse it. Otherwise, create a new frame.
+- Fixed bug for link headings when checking for empty headings
+
+
+* 0.0.4
+
+- Removed --no-wait when launching emacsclient from termux on
+notification-click.
+
+- Fixed single quotes in documentation
+
+
+* 0.0.3
+
+- Removed 'alert' package dependency
+- Not alerting for empty headings
+- Renotify on termux after clicking persistent notification
+
+
+* 0.0.2
+
+Initial release
+
